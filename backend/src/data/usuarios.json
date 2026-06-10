@@ -1,0 +1,18 @@
+[
+  {
+    "id": "usr-test-admin",
+    "nombre": "Admin Test",
+    "email": "admin@test.com",
+    "passwordHash": "$2a$10$N9YvWQ11VKW33QV7.4GwT.JtEORqKkQ6qWa0yeaL9D0wKrmpQgqzG",
+    "rol": "admin",
+    "activo": true
+  },
+  {
+    "id": "usr-test-colab",
+    "nombre": "Colab Test",
+    "email": "colab@test.com",
+    "passwordHash": "$2a$10$zM3vT/n4B8nhtPkHLfXxf.9A.nyjszGs04WDcoZagD8L8ysSfonZW",
+    "rol": "colaborador",
+    "activo": true
+  }
+]

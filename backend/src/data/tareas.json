@@ -1,0 +1,35 @@
+[
+  {
+    "id": "tar-001",
+    "proyectoId": "proy-activo",
+    "titulo": "Tarea A",
+    "descripcion": "Desc",
+    "responsableId": "usr-colab",
+    "prioridad": "alta",
+    "estado": "pendiente",
+    "fechaLimite": "2026-12-31",
+    "createdAt": "2026-01-01T00:00:00"
+  },
+  {
+    "id": "tar-002",
+    "proyectoId": "proy-activo",
+    "titulo": "Tarea B",
+    "descripcion": "Desc",
+    "responsableId": "usr-colab",
+    "prioridad": "media",
+    "estado": "en_progreso",
+    "fechaLimite": "2026-12-31",
+    "createdAt": "2026-01-02T00:00:00"
+  },
+  {
+    "id": "tar-fin",
+    "proyectoId": "proy-activo",
+    "titulo": "Tarea Finalizada",
+    "descripcion": "Desc",
+    "responsableId": "usr-colab",
+    "prioridad": "baja",
+    "estado": "finalizada",
+    "fechaLimite": "2026-12-31",
+    "createdAt": "2026-01-03T00:00:00"
+  }
+]

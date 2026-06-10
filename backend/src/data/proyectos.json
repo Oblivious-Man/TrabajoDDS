@@ -1,0 +1,34 @@
+[
+  {
+    "id": "proy-activo",
+    "codigo": "ACTIVO",
+    "nombre": "Proyecto Activo",
+    "descripcion": "Test",
+    "estado": "activo",
+    "integrantes": [
+      "usr-admin",
+      "usr-lider",
+      "usr-colab"
+    ]
+  },
+  {
+    "id": "proy-pausado",
+    "codigo": "PAUSADO",
+    "nombre": "Proyecto Pausado",
+    "descripcion": "Test",
+    "estado": "pausado",
+    "integrantes": [
+      "usr-colab"
+    ]
+  },
+  {
+    "id": "proy-final",
+    "codigo": "FINAL",
+    "nombre": "Proyecto Finalizado",
+    "descripcion": "Test",
+    "estado": "finalizado",
+    "integrantes": [
+      "usr-colab"
+    ]
+  }
+]
